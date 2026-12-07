@@ -8,6 +8,8 @@ function Experience() {
     'SQLite',
   ];
 
+  const baseUrl = import.meta.env.BASE_URL;
+
   return (
     <section id="experience" className="section experience-section">
       <div className="section-heading">
@@ -25,7 +27,7 @@ function Experience() {
           <div className="experience-company">
             <div className="experience-logo">
               <img
-                src="/images/infosys_image.png"
+                src={`${baseUrl}images/infosys_image.png`}
                 alt="Infosys"
               />
             </div>
@@ -74,7 +76,7 @@ function Experience() {
           </div>
 
           <a
-            href="/certificates/Ramisetty_Pavani_Infosys_Internship_Certificate.pdf"
+            href={`${baseUrl}certificates/Ramisetty_Pavani_Infosys_Internship_Certificate.pdf`}
             target="_blank"
             rel="noreferrer"
             className="certificate-link"

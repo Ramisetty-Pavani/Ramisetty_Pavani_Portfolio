@@ -7,7 +7,7 @@ const projects = [
     description:
       'A platform for managing events and coordinating resources, venues, vendors, attendees, sponsors, budgets, and approvals.',
     technologies: ['React', 'Python', 'Django', 'REST APIs', 'SQLite'],
-    image: '/images/projects/smart-event.png',
+    image: `${import.meta.env.BASE_URL}images/projects/smart-event.png`,
     github:
       'https://github.com/Ramisetty-Pavani/Smart_Event_Planning_Platform_with_Resource_Coordination_System',
     demo: 'https://smart-event-frontend-tkua.onrender.com/',
@@ -21,7 +21,7 @@ const projects = [
     technologies: [
       'HTML', 'CSS', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB'
     ],
-    image: '/images/projects/kishan-dost.jpg',
+    image: `${import.meta.env.BASE_URL}images/projects/kishan-dost.jpg`,
     github:
       'https://github.com/Ramisetty-Pavani/kishandost-both-frontend-and-backend',
   },
@@ -32,7 +32,7 @@ const projects = [
     description:
       'A learning project exploring document question answering using locally stored documents and a language model.',
     technologies: ['Python', 'Ollama', 'Llama 3.2', 'NumPy', 'Requests'],
-    image: '/images/projects/local-rag.png',
+    image: `${import.meta.env.BASE_URL}images/projects/local-rag.png`,
     github: 'https://github.com/Ramisetty-Pavani/RAG_LEARNING',
   },
   {
@@ -42,7 +42,7 @@ const projects = [
     description:
       'A beginner-level project exploring how information can be collected from web pages using scraping techniques.',
     technologies: ['Python'],
-    image: '/images/projects/web-scraping.jpg',
+    image: `${import.meta.env.BASE_URL}images/projects/web-scraping.jpg`,
     github: 'https://github.com/Ramisetty-Pavani/web_scraping',
   },
 ];
@@ -66,6 +66,7 @@ function Projects() {
                 src={project.image}
                 alt={`${project.title} project preview`}
                 onError={(event) => {
+                  console.error('Image failed to load:', project.image);
                   event.currentTarget.style.display = 'none';
                 }}
               />

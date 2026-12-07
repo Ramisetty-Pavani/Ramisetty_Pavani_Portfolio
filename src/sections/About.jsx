@@ -4,6 +4,8 @@ import { useState } from 'react';
 function About() {
   const [imageError, setImageError] = useState(false);
 
+  const baseUrl = import.meta.env.BASE_URL;
+
   return (
     <section id="about" className="section about-section">
       <div className="section-heading">
@@ -18,7 +20,7 @@ function About() {
         <div className="about-image">
           {!imageError ? (
             <img
-              src="/images/profile.jpeg"
+              src={`${baseUrl}images/profile.jpeg`}
               alt="Pavani Ramisetty"
               onError={() => setImageError(true)}
             />
@@ -78,23 +80,23 @@ function About() {
           </div>
 
           <div className="about-actions">
-  <a
-    href="/resume.pdf"
-    target="_blank"
-    rel="noreferrer"
-    className="primary-button"
-  >
-    <span>View Resume ↗</span>
-  </a>
+            <a
+              href={`${baseUrl}resume.pdf`}
+              target="_blank"
+              rel="noreferrer"
+              className="primary-button"
+            >
+              <span>View Resume ↗</span>
+            </a>
 
-  <a
-    href="/resume.pdf"
-    download="Pavani_Ramisetty_Resume.pdf"
-    className="secondary-button"
-  >
-    <span>Download Resume ↓</span>
-  </a>
-</div>
+            <a
+              href={`${baseUrl}resume.pdf`}
+              download="Pavani_Ramisetty_Resume.pdf"
+              className="secondary-button"
+            >
+              <span>Download Resume ↓</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
